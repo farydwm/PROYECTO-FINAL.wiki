@@ -18,4 +18,29 @@ ALCANCES
 Al priorizar prácticas adaptativas, COLSEED contribuye a estabilizar la seguridad alimentaria y fortalece la economía rural. Pequeños y medianos productores, que representan el 70% del sector agrícola , acceden a tecnología accesible para proteger sus cosechas de fenómenos extremos, evitando pérdidas económicas y reduciendo la dependencia de importaciones. Con COLSEED, se avanza hacia un modelo agrícola que equilibra rentabilidad y cuidado ambiental, asegurando alimentos de calidad.
 ***
 CRONOGRAMA
+*Semana 1: Presentar y elaborar los diagramas de componentes
 
+fundamentales y no fundamentales, el diagrama de caja negra y
+
+el diagrama tecnológico.
+
+* Semana 2: Conseguir los materiales necesarios e indispensables
+
+para el proyecto, bajo la supervisión del profesor de taller de
+
+electrónica.
+* Semana 3: Comenzar a armar el prototipo basado en los
+
+conceptos e ideas propias, y bajo la guía del profesor de taller de
+
+electrónica.
+
+* Semana 4: Continuar armando y mejorando los detalles del
+
+prototipo.
+
+* Semana 5: Realizar pruebas generales de funcionamiento, y
+
+efectuar correcciones y ajustes necesarios.
+
+* Semana 6: Presentación del producto final.
