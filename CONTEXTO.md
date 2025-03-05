@@ -18,7 +18,8 @@ ALCANCES
 Al priorizar prácticas adaptativas, COLSEED contribuye a estabilizar la seguridad alimentaria y fortalece la economía rural. Pequeños y medianos productores, que representan el 70% del sector agrícola , acceden a tecnología accesible para proteger sus cosechas de fenómenos extremos, evitando pérdidas económicas y reduciendo la dependencia de importaciones. Con COLSEED, se avanza hacia un modelo agrícola que equilibra rentabilidad y cuidado ambiental, asegurando alimentos de calidad.
 ***
 CRONOGRAMA
-*Semana 1: Presentar y elaborar los diagramas de componentes
+
+* Semana 1: Presentar y elaborar los diagramas de componentes
 
 fundamentales y no fundamentales, el diagrama de caja negra y
 
