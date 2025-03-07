@@ -8,6 +8,10 @@ PCB
 
 ***
 * 3D final
+* 
+![image](https://github.com/user-attachments/assets/fa3b96e5-7aa5-45bb-88c6-baa71976e720)
+* 
+![image](https://github.com/user-attachments/assets/8dba2b6e-8c20-4bb6-93c9-9cbec1973a65)
 
 ***
 * Fabricacion
