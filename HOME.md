@@ -49,7 +49,7 @@ KEY WORDS
 * Impacto ambiental: Consecuencias de la actividad agrícola sobre el ecosistema y el medio ambiente.
 ***
 POSTER
-![image](https://github.com/user-attachments/assets/120f6661-d40a-48e4-80ba-c7baf0eb1f6c)
+* ![image](https://github.com/user-attachments/assets/120f6661-d40a-48e4-80ba-c7baf0eb1f6c)
 
 ***
 RESULTADO FINAL 
