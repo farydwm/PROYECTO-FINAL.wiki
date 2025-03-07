@@ -11,9 +11,13 @@ PCB
 
 ***
 * Fabricacion
+* ![image](https://github.com/user-attachments/assets/18c2556c-b1f9-4dc8-85e6-9e7923f29ec6)
 
 ***
 * PCB con componentes 
+* ![image](https://github.com/user-attachments/assets/cf8d088c-f255-4fff-860a-317c044c0106)
 
 ***
 * PCB finalizada
+* 
+![image](https://github.com/user-attachments/assets/e1ace72d-3d82-4eba-9d40-a2f003ed0e82)
